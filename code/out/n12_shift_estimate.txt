@@ -1,0 +1,4 @@
+accuracy on reference             0.750
+estimated on current, raw weights 0.724   ESS 916 of 4000
+estimated on current, clipped     0.734   ESS 1303 of 4000
+true accuracy on current          0.721

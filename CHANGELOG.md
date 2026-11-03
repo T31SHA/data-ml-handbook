@@ -1,6 +1,11 @@
 # Changelog
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com), versioning: [SemVer](https://semver.org).
 
+## [Unreleased]
+### Added
+- ML Monitoring and Reliability chapter expanded: data contracts and input checks, multiple-testing control for feature drift, label-free performance estimation under covariate shift (importance weighting, effective sample size), calibration monitoring (ECE), CUSUM change detection, error-budget burn-rate alerting, training/serving skew and an incident-response sequence.
+- 2 new executed snippets: `code/n12_shift_estimate.py`, `code/n13_cusum.py`.
+
 ## [2.0.0] - 2026-10-29
 ### Added
 - Ten new chapters: Bayesian Inference in Practice; Experimentation and A/B Testing at Scale; Causal Inference in Practice; LLM Fine-Tuning, Evaluation and Retrieval in Depth; Time Series Forecasting in Depth; Recommender Systems in Depth; Data Modeling for Analytics; Distributed Data Systems; ML Monitoring and Reliability; Interview Problem Sets with Solutions.
