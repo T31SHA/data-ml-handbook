@@ -18,6 +18,58 @@ Every ML or data project moves through the same loop: **ingest → understand �
 | Production | 26 MLOps & system design · 27 monitoring · 28 debugging playbooks · 29 platform toolbox | ship, monitor and fix systems in production |
 | Decisions & recall | 30 decision flowcharts · 31 reference, glossary, interview · 32 problem sets · Index | decide fast, revise fast, find anything |
 
+## Paths
+
+Each path starts with this orientation chapter. Chapter numbers below match the handbook contents.
+
+### First ML project
+
+**Prerequisites:** basic Python syntax; no prior machine-learning experience is required. If Python is new, spend time with chapter 01 first.
+
+1. 00 · How to Use This Guide
+2. 01 · Python, NumPy, pandas, Polars & DuckDB
+3. 02 · From CSV to Model: The Workflow
+4. 03 · Worked Project: California Housing, End to End
+5. 12 · Classical Machine Learning
+6. 13 · Evaluation, Validation & Tuning
+
+### Interview refresher
+
+**Prerequisites:** working Python and basic algebra. Chapters 05–08 refresh the mathematics and statistics used later.
+
+1. 00 · How to Use This Guide
+2. 05 · Linear Algebra
+3. 06 · Calculus & Optimisation
+4. 07 · Probability, Information Theory & Discrete Maths
+5. 08 · Statistics, Experimentation & Causal Inference
+6. 09 · Bayesian Inference in Practice
+7. 10 · Experimentation and A/B Testing at Scale
+8. 11 · Causal Inference in Practice
+9. 12 · Classical Machine Learning
+10. 13 · Evaluation, Validation & Tuning
+11. 14 · Deep Learning Foundations
+12. 15 · Architectures: CNNs, RNNs, Transformers
+13. 21 · SQL for Analytics & Engineering
+14. 31 · Reference: Formula Sheet, Interview Bank & Glossary
+15. 32 · Interview Problem Sets with Solutions
+
+### Production and data engineering
+
+**Prerequisites:** basic Python and elementary SQL. Use chapters 01 and 21 as refreshers if needed.
+
+1. 00 · How to Use This Guide
+2. 01 · Python, NumPy, pandas, Polars & DuckDB
+3. 02 · From CSV to Model: The Workflow
+4. 21 · SQL for Analytics & Engineering
+5. 22 · Data Engineering Foundations
+6. 23 · Data Modeling for Analytics
+7. 24 · Spark, Kafka, Airflow & dbt
+8. 25 · Distributed Data Systems
+9. 26 · MLOps & Production ML System Design
+10. 27 · ML Monitoring and Reliability
+11. 28 · Debugging Playbooks
+12. 29 · Platform Toolbox: Git, Docker, Kubernetes, Cloud, Linux
+
 ## Conventions
 
 !!! intuition "Intuition"

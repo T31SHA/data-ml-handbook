@@ -2,7 +2,12 @@
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com), versioning: [SemVer](https://semver.org).
 
 ## [Unreleased]
+### Changed
+- Corrected regression metric definitions, the AIPW standard error, and LLaMA-2 tokenizer classification; housing EDA now follows a dedupe-then-split protocol and uses training data for target analysis.
+- Generated SQL result cells and a lightweight housing model setup in the Colab notebooks; docs homepage chapter list now comes from `mkdocs.yml`.
+- Clarified CI output checks and added reader paths for project, interview and production/data engineering readers.
 ### Added
+- Numeric output checks for selected deterministic scripts.
 - ML Monitoring and Reliability chapter expanded: data contracts and input checks, multiple-testing control for feature drift, label-free performance estimation under covariate shift (importance weighting, effective sample size), calibration monitoring (ECE), CUSUM change detection, error-budget burn-rate alerting, training/serving skew and an incident-response sequence.
 - 2 new executed snippets: `code/n12_shift_estimate.py`, `code/n13_cusum.py`.
 

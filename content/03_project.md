@@ -13,19 +13,21 @@ To make the cleaning realistic, the raw export below has defects injected on pur
 @@code code/proj01_make_csv.py@@
 @@out code/out/proj01_make_csv.txt@@
 
-## Step 2 · EDA
+## Step 2 · Raw-data checks, split, then EDA
 
 @@code code/proj02_eda.py@@
 @@out code/out/proj02_eda.txt@@
 
 ![](figures/proj_eda.png)
 
-**What EDA told us.**
+The shape, duplicate count, missingness and raw region labels above are checks on the full file. After removing exact duplicates, we split 80/20 with `random_state=42`; the target summary, correlations and plots use training rows only. This follows the **split before you look** rule: held-out targets do not guide EDA-driven choices.
 
-- **Duplicates** (150) must go before splitting, otherwise copies land in both train and test.
+**What training-set EDA told us.**
+
+- **Duplicates** (150) are removed before splitting, otherwise copies could land in both train and test.
 - **Region labels** need normalising (trailing spaces, case).
-- **Income** is the dominant linear driver (r = 0.69), but location matters non-linearly: the coast is expensive, so a tree model should beat a linear one.
-- **The target is capped at 5.0** (4.8% of rows): these are *censored* values. Errors there are partly irreducible; a residual plot will show it.
+- **Income** is the dominant linear driver; location also matters non-linearly, so a tree model may beat a linear one.
+- **The target is capped at 5.0**: these are *censored* values. Errors there are partly irreducible; a residual plot will show it.
 - **`AveOccup` and `AveRooms` have extreme outliers** (max 1,243 occupants per household). Tree models are robust to this; linear models need capping or logs.
 
 ## Step 3 · Pipeline and model comparison (5-fold CV on training data)

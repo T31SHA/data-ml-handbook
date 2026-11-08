@@ -28,9 +28,11 @@ Adjust for a set $Z$ that blocks every backdoor path from $T$ to $Y$ and contain
 | AIPW / doubly robust | regression + IPW-weighted residuals | either model correct |
 | Double ML | AIPW with cross-fitted ML nuisances | nuisances converge at $n^{-1/4}$ |
 
-The AIPW influence function, whose sample mean is the estimate and whose standard deviation gives the standard error:
+The AIPW influence function, whose sample mean is the estimate. Its standard error is its sample standard deviation divided by $\sqrt n$:
 
 $$\psi_i=\hat\mu_1(X_i)-\hat\mu_0(X_i)+\frac{T_i(Y_i-\hat\mu_1(X_i))}{\hat e(X_i)}-\frac{(1-T_i)(Y_i-\hat\mu_0(X_i))}{1-\hat e(X_i)}.$$
+
+$$\widehat{SE}=\frac{\operatorname{sd}(\psi)}{\sqrt n}.$$
 
 @@code code/n03_ipw_aipw.py@@
 @@out code/out/n03_ipw_aipw.txt@@

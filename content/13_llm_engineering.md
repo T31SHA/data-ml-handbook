@@ -25,9 +25,10 @@ tagline: Building with large language models: tokenization, context windows, sam
 | Algorithm | Idea | Used by |
 |---|---|---|
 | BPE | repeatedly merge the most frequent adjacent pair | GPT family (tiktoken), LLaMA-3 |
+| BPE (SentencePiece) | BPE with SentencePiece tokenization | LLaMA-2 |
 | Byte-level BPE | BPE over bytes: no unknown tokens | GPT-2+, RoBERTa |
 | WordPiece | merge by likelihood gain | BERT |
-| Unigram (SentencePiece) | prune a big vocab by likelihood | T5, LLaMA-2, multilingual models |
+| Unigram (SentencePiece) | prune a big vocab by likelihood | T5, multilingual models |
 
 !!! example "Worked example: BPE merge"
     Corpus "low low lower lowest". Start from characters. The most frequent pair is (l, o), then (lo, w): "low" becomes one token, while "lower" = low + e + r until (e, r) merges. Rare words split into frequent pieces, so there are no out-of-vocabulary words, and the vocabulary (32k–256k) trades sequence length for embedding-table size.

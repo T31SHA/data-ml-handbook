@@ -18,4 +18,24 @@ nav = re.findall(r'^\s+- "(\d\d) · (.+)": handbook/(\S+)\.md$', open("mkdocs.ym
 idx = ["# Contents", "", "All chapters in reading order.", "", "| # | Chapter |", "|---|---|"]
 idx += [f"| {n} | [{t}]({f}.md) |" for n, t, f in nav]
 open(os.path.join(out, "index.md"), "w").write("\n".join(idx) + "\n")
+stats = re.search(r"<sub>(.*?)</sub>", open("README.md").read(), re.S).group(1).strip()
+home = [
+    "# Data/ML Handbook — The Elite Field Guide",
+    "",
+    "![Data/ML Handbook](assets/banner.png)",
+    "",
+    "**From raw CSV to production.** " + stats,
+    "",
+    "Every section pairs **intuition → math → worked numbers → runnable code → pitfalls**. Read it here, run it in Colab, or",
+    "[download the PDF](https://github.com/T31SHA/data-ml-handbook/releases/latest).",
+    "",
+    "[Choose a reading path](handbook/00_orientation.md#paths) in the orientation chapter.",
+    "",
+    "## Contents",
+    "",
+    f"{len(nav)} chapters in reading order.",
+    "",
+]
+home += [f"- [{n} · {t}](handbook/{f}.md)" for n, t, f in nav]
+open("docs/index.md", "w").write("\n".join(home) + "\n")
 print("docs generated:", len(os.listdir(out)), "pages")

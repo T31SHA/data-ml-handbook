@@ -69,7 +69,8 @@ A model is calibrated if, among cases scored 0.7, about 70% are positive. Trees/
 | MAE | $\frac1n\sum\lvert y-\hat y\rvert$ | yes | interpretable units; median-optimal |
 | RMSE | $\sqrt{\frac1n\sum(y-\hat y)^2}$ | no | penalises big errors; mean-optimal |
 | MAPE | $\frac{100}{n}\sum\lvert\frac{y-\hat y}{y}\rvert$ | — | undefined at $y=0$; asymmetric |
-| sMAPE / WAPE | $\frac{\sum\lvert y-\hat y\rvert}{\sum\lvert y\rvert}$ | yes | forecasting across SKUs |
+| WAPE | $\frac{\sum\lvert y-\hat y\rvert}{\sum\lvert y\rvert}$ | yes | scale-free; robust to zeros in individual rows |
+| sMAPE | $\frac{100}{n}\sum\frac{2\lvert y-\hat y\rvert}{\lvert y\rvert+\lvert\hat y\rvert}$ | — | bounded 0–200%; undefined when $y=\hat y=0$ |
 | $R^2$ | $1 - \frac{SS_{res}}{SS_{tot}}$ | no | variance explained; can be negative on test |
 | RMSLE | RMSE on $\log(1+y)$ | partly | relative errors, right-skewed targets |
 | Pinball | $\max(q\,e, (q-1)e)$ | | quantile forecasts / prediction intervals |

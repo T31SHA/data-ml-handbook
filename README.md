@@ -16,7 +16,7 @@
 [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-555555?style=flat-square)](LICENSE-CONTENT)
 [![Stars](https://img.shields.io/github/stars/T31SHA/data-ml-handbook?style=social)](https://github.com/T31SHA/data-ml-handbook/stargazers)
 
-**[Read online](https://t31sha.github.io/data-ml-handbook/)** &nbsp;&nbsp;|&nbsp;&nbsp; **[Download the PDF](https://github.com/T31SHA/data-ml-handbook/releases/latest)** &nbsp;&nbsp;|&nbsp;&nbsp; **[Open the notebooks](notebooks/)**
+**[Read online](https://t31sha.github.io/data-ml-handbook/)** &nbsp;&nbsp;|&nbsp;&nbsp; **[Choose a reading path](content/00_orientation.md#paths)** &nbsp;&nbsp;|&nbsp;&nbsp; **[Download the PDF](https://github.com/T31SHA/data-ml-handbook/releases/latest)** &nbsp;&nbsp;|&nbsp;&nbsp; **[Open the notebooks](notebooks/)**
 
 <br>
 
@@ -35,7 +35,7 @@ Most references give you either the theory or the code. This one gives you both,
 <table>
 <tr>
 <td width="25%" valign="top"><b>Derived, not asserted</b><br><sub>Every key result is worked through step by step, from linear algebra to DPO.</sub></td>
-<td width="25%" valign="top"><b>Code that actually ran</b><br><sub>Every printed output comes from a real execution and is re-checked in CI.</sub></td>
+<td width="25%" valign="top"><b>Code that actually ran</b><br><sub>CI runs every snippet. It compares numeric output to the published output (relative tolerance 1e-3) for <code>n03_ipw_aipw</code>, <code>n04_did</code>, <code>n08_scd2</code> and <code>s08_metrics</code>.</sub></td>
 <td width="25%" valign="top"><b>Built for production</b><br><sub>Monitoring, drift, data modeling, distributed systems and debugging playbooks.</sub></td>
 <td width="25%" valign="top"><b>Interview ready</b><br><sub>Problem sets with full solutions across probability, statistics, ML, SQL and design.</sub></td>
 </tr>
