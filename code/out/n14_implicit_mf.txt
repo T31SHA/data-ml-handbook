@@ -1,0 +1,5 @@
+users 400, items 300, train density 0.067, held-out pairs 1812
+popularity    recall@10=0.158  nDCG@10=0.158  coverage=0.07
+iALS alpha=1  recall@10=0.241  nDCG@10=0.217  coverage=0.64
+iALS alpha=20 recall@10=0.092  nDCG@10=0.065  coverage=0.97
+BPR           recall@10=0.180  nDCG@10=0.158  coverage=0.81

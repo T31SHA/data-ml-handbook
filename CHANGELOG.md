@@ -10,6 +10,8 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 - Numeric output checks for selected deterministic scripts.
 - ML Monitoring and Reliability chapter expanded: data contracts and input checks, multiple-testing control for feature drift, label-free performance estimation under covariate shift (importance weighting, effective sample size), calibration monitoring (ECE), CUSUM change detection, error-budget burn-rate alerting, training/serving skew and an incident-response sequence.
 - 2 new executed snippets: `code/n12_shift_estimate.py`, `code/n13_cusum.py`.
+- Recommender Systems chapter expanded: implicit ALS objective and the $Y^\top Y$ speed-up, BPR gradient and negative sampling, time-based evaluation against a popularity baseline, the log-Q correction for in-batch softmax, and cold start with exploration traffic.
+- 2 new executed snippets: `code/n14_implicit_mf.py`, `code/n15_logq.py`.
 
 ## [2.0.0] - 2026-10-29
 ### Added

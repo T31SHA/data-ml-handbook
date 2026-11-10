@@ -1,0 +1,3 @@
+true mean rank of the 20 most popular items: 16
+no correction   top-10 recall=0.35  corr(theta, true)=0.37  mean rank of 20 most popular=109
+log-Q corrected top-10 recall=1.00  corr(theta, true)=0.90  mean rank of 20 most popular=16
