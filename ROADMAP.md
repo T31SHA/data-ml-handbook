@@ -6,6 +6,9 @@
 - [ ] Per-section PDF downloads
 
 ## v1.2 — depth
+- [x] Dedicated computer vision and pre-LLM NLP foundations chapters
+- [x] Practical EDA, metric trees, cohort and funnel analysis chapter
+- [ ] Expand time-series forecasting, data modeling and distributed systems chapters
 - [ ] Graph ML (GNNs) and geometric deep learning
 - [ ] Bayesian ML & probabilistic programming (PyMC)
 - [ ] Streaming ML and online learning
@@ -17,5 +20,6 @@
 - [ ] Translations (Swahili, Arabic, Spanish, French…)
 - [ ] Interactive figures on the docs site
 - [ ] Exercises with solutions per section
+- [ ] Deeper data-analysis case studies, including metric ownership and causal follow-through
 
 Want to own one of these? Open a "New topic" issue and say so.

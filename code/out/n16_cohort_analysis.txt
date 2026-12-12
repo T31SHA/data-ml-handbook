@@ -1,0 +1,6 @@
+cohort sizes: {'2025-01': 2, '2025-02': 2}
+retention by age:
+age        0    1    2
+cohort                
+2025-01  1.0  1.0  0.5
+2025-02  1.0  0.5  NaN

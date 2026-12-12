@@ -10,13 +10,13 @@ Every ML or data project moves through the same loop: **ingest → understand �
 
 | Part | Sections | Read it when you need to… |
 |---|---|---|
-| Foundations | 01 Python stack · 02 CSV→model workflow · 03 worked project · 04 visualisation | go from a file to a trustworthy baseline quickly |
-| Mathematics | 05 linear algebra · 06 calculus & optimisation · 07 probability · 08 statistics · 09 Bayesian inference · 10 experimentation · 11 causal inference | understand *why* algorithms work, derive gradients, run experiments |
-| Machine learning | 12 classical ML · 13 evaluation & tuning · 14 deep learning · 15 architectures | choose, train, tune and diagnose models |
-| AI engineering | 16 LLM engineering · 17 LLM fine-tuning, evaluation & retrieval · 18 applied AI · 19 forecasting · 20 recommender systems | build RAG/agents, CV, RL, recsys, forecasting, anomaly detection, fair & explainable systems |
-| Data engineering | 21 SQL · 22 foundations · 23 data modeling · 24 Spark/Kafka/Airflow/dbt · 25 distributed systems | design pipelines, warehouses and lakehouses |
-| Production | 26 MLOps & system design · 27 monitoring · 28 debugging playbooks · 29 platform toolbox | ship, monitor and fix systems in production |
-| Decisions & recall | 30 decision flowcharts · 31 reference, glossary, interview · 32 problem sets · Index | decide fast, revise fast, find anything |
+| Foundations | 01 Python stack · 02 CSV→model workflow · 03 worked project · 04 visualisation · 05 analysis in practice | understand data, define useful metrics and communicate evidence |
+| Mathematics | 06 linear algebra · 07 calculus & optimisation · 08 probability · 09 statistics · 10 Bayesian · 11 experimentation · 12 causal inference | understand why algorithms work, derive gradients and design studies |
+| Machine learning | 13 classical ML · 14 evaluation & tuning · 15 deep learning · 16 architectures · 17 computer vision · 18 NLP | choose, train, evaluate and diagnose models across modalities |
+| AI engineering | 19 LLM engineering · 20 LLM adaptation · 21 applied AI · 22 forecasting · 23 recommender systems | build and evaluate language, vision, forecasting and ranking systems |
+| Data engineering | 24 SQL · 25 foundations · 26 data modeling · 27 Spark/Kafka/Airflow/dbt · 28 distributed systems | design pipelines, warehouses and lakehouses |
+| Production | 29 MLOps & system design · 30 monitoring · 31 debugging playbooks · 32 platform toolbox | ship, monitor and fix systems in production |
+| Decisions & recall | 33 decision flowcharts · 34 reference, glossary, interview · 35 problem sets · Index | decide fast, revise fast and find anything |
 
 ## Paths
 
@@ -30,45 +30,45 @@ Each path starts with this orientation chapter. Chapter numbers below match the 
 2. 01 · Python, NumPy, pandas, Polars & DuckDB
 3. 02 · From CSV to Model: The Workflow
 4. 03 · Worked Project: California Housing, End to End
-5. 12 · Classical Machine Learning
-6. 13 · Evaluation, Validation & Tuning
+5. 13 · Classical Machine Learning
+6. 14 · Evaluation, Validation & Tuning
 
 ### Interview refresher
 
-**Prerequisites:** working Python and basic algebra. Chapters 05–08 refresh the mathematics and statistics used later.
+**Prerequisites:** working Python and basic algebra. Chapters 06–09 refresh the mathematics and statistics used later.
 
 1. 00 · How to Use This Guide
-2. 05 · Linear Algebra
-3. 06 · Calculus & Optimisation
-4. 07 · Probability, Information Theory & Discrete Maths
-5. 08 · Statistics, Experimentation & Causal Inference
-6. 09 · Bayesian Inference in Practice
-7. 10 · Experimentation and A/B Testing at Scale
-8. 11 · Causal Inference in Practice
-9. 12 · Classical Machine Learning
-10. 13 · Evaluation, Validation & Tuning
-11. 14 · Deep Learning Foundations
-12. 15 · Architectures: CNNs, RNNs, Transformers
-13. 21 · SQL for Analytics & Engineering
-14. 31 · Reference: Formula Sheet, Interview Bank & Glossary
-15. 32 · Interview Problem Sets with Solutions
+2. 06 · Linear Algebra
+3. 07 · Calculus & Optimisation
+4. 08 · Probability, Information Theory & Discrete Maths
+5. 09 · Statistics, Experimentation & Causal Inference
+6. 10 · Bayesian Inference in Practice
+7. 11 · Experimentation and A/B Testing at Scale
+8. 12 · Causal Inference in Practice
+9. 13 · Classical Machine Learning
+10. 14 · Evaluation, Validation & Tuning
+11. 15 · Deep Learning Foundations
+12. 16 · Architectures: CNNs, RNNs, Transformers
+13. 22 · SQL for Analytics & Engineering
+14. 32 · Reference: Formula Sheet, Interview Bank & Glossary
+15. 33 · Interview Problem Sets with Solutions
 
 ### Production and data engineering
 
-**Prerequisites:** basic Python and elementary SQL. Use chapters 01 and 21 as refreshers if needed.
+**Prerequisites:** basic Python and elementary SQL. Use chapters 01 and 22 as refreshers if needed.
 
 1. 00 · How to Use This Guide
 2. 01 · Python, NumPy, pandas, Polars & DuckDB
 3. 02 · From CSV to Model: The Workflow
-4. 21 · SQL for Analytics & Engineering
-5. 22 · Data Engineering Foundations
-6. 23 · Data Modeling for Analytics
-7. 24 · Spark, Kafka, Airflow & dbt
-8. 25 · Distributed Data Systems
-9. 26 · MLOps & Production ML System Design
-10. 27 · ML Monitoring and Reliability
-11. 28 · Debugging Playbooks
-12. 29 · Platform Toolbox: Git, Docker, Kubernetes, Cloud, Linux
+4. 22 · SQL for Analytics & Engineering
+5. 23 · Data Engineering Foundations
+6. 24 · Data Modeling for Analytics
+7. 25 · Spark, Kafka, Airflow & dbt
+8. 26 · Distributed Data Systems
+9. 27 · MLOps & Production ML System Design
+10. 28 · ML Monitoring and Reliability
+11. 29 · Debugging Playbooks
+12. 30 · Platform Toolbox: Git, Docker, Kubernetes, Cloud, Linux
 
 ## Conventions
 

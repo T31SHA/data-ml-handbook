@@ -1,0 +1,4 @@
+input: 32x32, receptive field: 1, jump: 1
+layer 1: map=32x32, receptive field=3, jump=1
+layer 2: map=16x16, receptive field=5, jump=2
+layer 3: map=16x16, receptive field=9, jump=2

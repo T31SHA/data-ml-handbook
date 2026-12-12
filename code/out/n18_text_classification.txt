@@ -1,0 +1,6 @@
+train/test documents: 450/150
+majority accuracy: 0.527
+TF-IDF logistic accuracy: 0.887
+TF-IDF logistic macro F1: 0.886
+most negative features: unhelpful but, terrible but, late but, failed
+most positive features: quick but, reliable but, well but, easy but

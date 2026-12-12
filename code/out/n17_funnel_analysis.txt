@@ -1,0 +1,3 @@
+step users: {'visit': 4, 'signup': 2, 'purchase': 2}
+visit -> signup: 2/4 = 0.50
+signup -> purchase: 1/2 = 0.50

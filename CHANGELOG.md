@@ -2,6 +2,11 @@
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com), versioning: [SemVer](https://semver.org).
 
 ## [Unreleased]
+### Added
+- Data Analysis in Practice, Computer Vision in Depth and NLP Fundamentals chapters, covering analytical workflow and KPI/cohort/funnel reasoning; core vision geometry, detection, segmentation and deployment; and pre-LLM text processing, sparse baselines, sequence labelling, evaluation and multilingual considerations.
+- 6 seeded, CPU-only executed examples (`code/n16`–`n21`) with captured outputs for cohort retention, funnels, text classification, BIO span evaluation, convolution geometry and overlap metrics.
+### Changed
+- Expanded the handbook to 36 chapters and updated the ordered navigation, reader map, README chapter list, generated docs homepage and notebooks.
 ### Changed
 - Corrected regression metric definitions, the AIPW standard error, and LLaMA-2 tokenizer classification; housing EDA now follows a dedupe-then-split protocol and uses training data for target analysis.
 - Generated SQL result cells and a lightweight housing model setup in the Colab notebooks; docs homepage chapter list now comes from `mkdocs.yml`.

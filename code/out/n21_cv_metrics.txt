@@ -1,0 +1,4 @@
+IoU(box 0, box 1): 0.681
+NMS kept indices: [0, 2]
+mask Dice: 0.667
+mask IoU: 0.500
